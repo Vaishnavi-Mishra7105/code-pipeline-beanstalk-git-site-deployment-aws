@@ -68,37 +68,37 @@ I have included screenshots of the project to demonstrate the configuration and 
  1. Elastic Beanstalk Website
 Shows the PHP application hosted using AWS Elastic Beanstalk.
 
-![Elastic Beanstalk Website](sceenshot/beanstalk-site.png)
+![Elastic Beanstalk Website](screenshot/beanstalk-site.png)
 
  2. CodePipeline GitHub Connection
 Shows the GitHub connection configured with AWS CodePipeline.
 
-![GitHub Connection](sceenshot/code-pipeline-connection.png)
+![GitHub Connection](screenshot/code-pipeline-connection.png)
 
  3. CodePipeline Stages
 Shows all four pipeline stages and their successful execution.
 
-![CodePipeline Stages](sceenshot/code-pipeline-stages.png)
+![CodePipeline Stages](screenshot/code-pipeline-stages.png)
 
  4. Default Website
 Shows the default website before application content changes.
 
-![Default Website](sceenshot/default-site.png)
+![Default Website](screenshot/default-site.png)
 
  5. Final Deployment
 Shows the application running on the final deployment environment.
 
-![Final Deployment](sceenshot/deployment-public-server.png)
+![Final Deployment](screenshot/deployment-public-server.png)
 
  6. Manual Approval
 Shows the manual approval stage in AWS CodePipeline.
 
-![Manual Approval](sceenshot/manual-approval.png)
+![Manual Approval](screenshot/manual-approval.png)
 
  7. Testing Environment Content Update
 Shows the updated application content in the testing environment.
 
-![Testing Environment](sceenshot/update-content-testing.png)
+![Testing Environment](screenshot/update-content-testing.png)
 
  Project Outcome
 
